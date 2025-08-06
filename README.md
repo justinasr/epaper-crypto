@@ -14,7 +14,7 @@ PRIVATE_KEY
 
 2. Set up and run the project:
 ```sh
-pipenv sync --dev
+pipenv sync
 export KRAKEN_CREDENTIALS=/path/to/credentials
 pipenv run python3 main.py
 ```
@@ -38,6 +38,14 @@ pipenv run python3 main.py
 | White  | D/C (data/command) | 22             | 25       |
 | Orange | RES (reset?)       | 11             | 17       |
 | Purple | BUSY (screen busy) | 18             | 24       |
+
+## 🚨 Troubleshooting:
+
+In case of `ModuleNotFoundError: No module named 'RPi'` error, create `.env` file with:
+
+```sh
+PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages
+```
 
 ## 📚 References:
 
